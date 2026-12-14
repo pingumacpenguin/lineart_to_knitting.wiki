@@ -1,4 +1,4 @@
-Welcome to the lineart_to_knitting wiki!
+Welcome to the Red Fox lineart_to_knitting wiki!
 
 Not much to say. This is a simple script to produce knitting/crochet/cross stitch patterns from simple line art files. 
 
