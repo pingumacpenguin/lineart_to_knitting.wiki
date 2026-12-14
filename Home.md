@@ -8,7 +8,7 @@ Output looks something like this.
 
 The aspect ratio is correct in real life, so if it looks odd on the Git Wiki web page,ignore that. 
 
-<img width="2000" height="2827" alt="image" src="https://github.com/user-attachments/assets/488d9e3c-fc22-4025-a59b-23da47098a7f" />
+<img width="2827" height="2827" alt="image" src="https://github.com/user-attachments/assets/488d9e3c-fc22-4025-a59b-23da47098a7f" />
 
 It also produces knitting instructions. 
 
