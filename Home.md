@@ -2,6 +2,14 @@ Welcome to the lineart_to_knitting wiki!
 
 Not much to say. This is a simple script to produce knitting/crochet/cross stitch patterns from simple line art files. 
 
+We start with a simple line art drawing, and the script does all of the hard work of converting it to a useable pattern and instructions. 
+
+<img width="182" height="309" alt="image" src="https://github.com/user-attachments/assets/c1bc583b-6de1-4993-ae4b-2fc8337aa4a5" />
+
+The picture can be single coloured or multi coloured, but bear in mind, ultimately it needs to be relatively simple, as the colour resolution of a knitted swatch is not very high. 
+
+
+
 The output is in the form of .PDF files, jpegs and test files which can be further processed to drive knitting machines. 
 
 Output looks something like this. 
