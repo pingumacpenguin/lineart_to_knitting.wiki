@@ -4,7 +4,7 @@ Not much to say. This is a simple script to produce knitting/crochet/cross stitc
 
 Something like this (only not as mangled by github wikiness obviously). 
 
-<img width="2400" height="2827" alt="image" src="https://github.com/user-attachments/assets/488d9e3c-fc22-4025-a59b-23da47098a7f" />
+<img width="2400" height="2200" alt="image" src="https://github.com/user-attachments/assets/488d9e3c-fc22-4025-a59b-23da47098a7f" />
 
 
 
