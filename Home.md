@@ -10,7 +10,7 @@ The picture can be single coloured or multi coloured, but bear in mind, ultimate
 
 
 
-The output is in the form of .PDF files, jpegs and test files which can be further processed to drive knitting machines. 
+The output is in the form of .PDF files, jpegs and text files which can be further processed to drive knitting machines. 
 
 Output looks something like this. 
 
